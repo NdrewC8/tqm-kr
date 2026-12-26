@@ -56,13 +56,13 @@
     });
   });
 
-  // Package quick-select buttons
+  // Scope quick-select buttons
   const serviceSelect = document.getElementById('service');
-  document.querySelectorAll('.package-select-btn').forEach((btn) => {
+  document.querySelectorAll('.scope-select-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const pkg = btn.getAttribute('data-package');
-      if (serviceSelect && pkg) {
-        serviceSelect.value = pkg;
+      const targetService = btn.getAttribute('data-service');
+      if (serviceSelect && targetService) {
+        serviceSelect.value = targetService;
       }
     });
   });
@@ -91,11 +91,11 @@
       }
 
       const formatted = [
-        '[팀쿼러마스터 도입·교육 문의]',
+        '[팀쿼러마스터 프로젝트·교육 문의]',
         `- 기업/기관명: ${company}`,
         `- 담당자: ${name}`,
         `- 회신 연락처: ${phone}`,
-        `- 관심 분야/패키지: ${service}`,
+        `- 관심 사업 영역: ${service}`,
         `- 문의 내용: ${message || '세부 상담 희망'}`,
         '',
         '※ 전화 상담: 010-8388-0848 / 팩스: 0504-004-0848'
